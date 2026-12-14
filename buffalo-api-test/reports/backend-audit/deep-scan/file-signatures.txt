@@ -1,0 +1,18 @@
+{
+  file: 'source/assets/assets_main_index.js',
+  bytes: 58497,
+  firstBytesHex: '53797374656d2e726567697374657228226368756e6b733a',
+  firstText: 'System.register("chunks:///_virtual/debug-view-runtime-control.ts",["./rollupPluginModLoBabelHelpers'
+}
+{
+  file: 'source/chunks/bundle.js',
+  bytes: 11209,
+  firstBytesHex: '53797374656d2e7265676973746572285b5d2c2066756e63',
+  firstText: 'System.register([], function(_export, _context) { return { execute: function () { System.register("c'
+}
+{
+  file: 'source/assets/assets_main_config.json',
+  bytes: 26009,
+  firstBytesHex: '7b22696d706f727442617365223a22696d706f7274222c22',
+  firstText: '{"importBase":"import","nativeBase":"native","name":"main","deps":[],"uuids":["01n/xO9QlJh7UrkRsitwR'
+}

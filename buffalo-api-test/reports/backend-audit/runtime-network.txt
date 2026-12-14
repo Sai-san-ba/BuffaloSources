@@ -1,0 +1,3 @@
+source/chunks/bundle.js:5:https://github.com/facebook/regenerator/blob/main/LICENSE
+source/assets/assets_main_index.js:12:https://github.com/facebook/regenerator/blob/main/LICENSE
+source/assets/assets_main_index.js:17:fetch(

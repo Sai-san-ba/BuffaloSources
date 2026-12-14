@@ -1,0 +1,327 @@
+--2026-11-24 11:35:33--  https://african-buffalo-v1-02.qianxu168.com/
+Resolving african-buffalo-v1-02.qianxu168.com (african-buffalo-v1-02.qianxu168.com)... 172.67.224.14, 104.21.0.69, 2606:4700:3030::6815:45, ...
+Connecting to african-buffalo-v1-02.qianxu168.com (african-buffalo-v1-02.qianxu168.com)|172.67.224.14|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘deploy/source/african-buffalo-v1-02.qianxu168.com/index.html’
+
+     0K .                                                      11.6M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-11-24 11:35:33 (11.6 MB/s) - ‘deploy/source/african-buffalo-v1-02.qianxu168.com/index.html’ saved [2021]
+
+--2026-11-24 11:35:34--  https://african-buffalo-v1-02.qianxu168.com/style.css
+Reusing existing connection to african-buffalo-v1-02.qianxu168.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/css]
+Saving to: ‘deploy/source/african-buffalo-v1-02.qianxu168.com/style.css’
+
+     0K .                                                      2.22M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-11-24 11:35:34 (2.22 MB/s) - ‘deploy/source/african-buffalo-v1-02.qianxu168.com/style.css’ saved [1222]
+
+--2026-11-24 11:35:34--  https://african-buffalo-v1-02.qianxu168.com/src/polyfills.bundle.js
+Reusing existing connection to african-buffalo-v1-02.qianxu168.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/javascript]
+Saving to: ‘deploy/source/african-buffalo-v1-02.qianxu168.com/src/polyfills.bundle.js’
+
+     0K .......... ....                                        6.13M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-11-24 11:35:34 (6.13 MB/s) - ‘deploy/source/african-buffalo-v1-02.qianxu168.com/src/polyfills.bundle.js’ saved [14750]
+
+--2026-11-24 11:35:34--  https://african-buffalo-v1-02.qianxu168.com/src/system.bundle.js
+Reusing existing connection to african-buffalo-v1-02.qianxu168.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/javascript]
+Saving to: ‘deploy/source/african-buffalo-v1-02.qianxu168.com/src/system.bundle.js’
+
+     0K .......... .                                           2.22M=0.005s
+
+Last-modified header missing -- time-stamps turned off.
+2026-11-24 11:35:34 (2.22 MB/s) - ‘deploy/source/african-buffalo-v1-02.qianxu168.com/src/system.bundle.js’ saved [12259]
+
+--2026-11-24 11:35:34--  https://african-buffalo-v1-02.qianxu168.com/src/import-map.json
+Reusing existing connection to african-buffalo-v1-02.qianxu168.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 40 [application/json]
+Saving to: ‘deploy/source/african-buffalo-v1-02.qianxu168.com/src/import-map.json’
+
+     0K                                                       100% 1.53M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-11-24 11:35:35 (1.53 MB/s) - ‘deploy/source/african-buffalo-v1-02.qianxu168.com/src/import-map.json’ saved [40/40]
+
+No URLs found in /dev/null.
+FINISHED --2026-11-24 11:35:35--
+Total wall clock time: 1.4s
+Downloaded: 5 files, 30K in 0.008s (3.49 MB/s)
+Converting links in deploy/source/african-buffalo-v1-02.qianxu168.com/index.html... 4.
+4-0
+Converting links in deploy/source/african-buffalo-v1-02.qianxu168.com/style.css... nothing to do.
+Converted links in 2 files in 0.002 seconds.
+[2026-12-05T13:58:24.483Z] Starting recovery: 258 records
+[2026-12-05T13:58:25.264Z] DOWNLOADED index.js 03d0a2ce6a9d464c5a57c755d6ffc6b95d5619f2624a2ca346152255d666434e
+[2026-12-05T13:58:26.655Z] DOWNLOADED application.js 8e2e8343e28893290d9259b5db57477d80c5984332669657e34be7f864aa2132
+[2026-12-05T13:58:27.178Z] DOWNLOADED src/settings.json 72b5b0c74d6b0e8f903bdb238882bcd67b53480d6264815208fe3af5640a85a1
+[2026-12-05T13:58:27.430Z] DOWNLOADED src/../cocos-js/cc.js d82c18875e50db15ae06de22b05b069ccef7a5a41d4a4281beee2c42acaeb66e
+[2026-12-05T13:58:27.736Z] DOWNLOADED src/chunks/bundle.js 12d2c0bad8b9449a89cadfc851101990ab1b534d2d962a6d317eb691cf50810b
+[2026-12-05T13:58:27.894Z] DOWNLOADED assets/internal/config.json 128ae48e353467adf8dc2221d49fb4d6ef1ec3557b7bb82af871dbd591d8fe9b
+[2026-12-05T13:58:28.355Z] DOWNLOADED assets/internal/index.js 4f8d904ed3a667ba5ec59301a47c6b9e4f22ab954aae5abd02d9094db95586ef
+[2026-12-05T13:58:28.775Z] DOWNLOADED assets/internal/import/0c/0ca60d3e4.json e01731e271ff4f10c4d935582f51892279ebb4e59b98493fce1c437ff20fc223
+[2026-12-05T13:58:29.004Z] FAILED assets/internal/import/1c/1c02ae6f-4492-4915-b8f8-7492a3b1e4cd.json: HTML fallback response
+[2026-12-05T13:58:29.223Z] FAILED assets/internal/import/50/50f4348b-c883-4e2f-8f11-ce233b859fa1.json: HTML fallback response
+[2026-12-05T13:58:29.369Z] FAILED assets/internal/import/60/60f7195c-ec2a-45eb-ba94-8955f60e81d0.json: HTML fallback response
+[2026-12-05T13:58:29.743Z] FAILED assets/internal/import/81/810e96e4-e456-4468-9b59-f4e8f39732c0.json: HTML fallback response
+[2026-12-05T13:58:29.939Z] FAILED assets/internal/import/87/871c3b6c-7379-419d-bda3-794b239ab90d.json: HTML fallback response
+[2026-12-05T13:58:30.108Z] FAILED assets/internal/import/8b/8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107.json: HTML fallback response
+[2026-12-05T13:58:30.656Z] FAILED assets/internal/import/97/970b0598-bcb0-4714-91fb-2e81440dccd8.json: HTML fallback response
+[2026-12-05T13:58:31.617Z] FAILED assets/internal/import/a3/a3cd009f-0ab0-420d-9278-b9fdab939bbc.json: HTML fallback response
+[2026-12-05T13:58:31.793Z] FAILED assets/internal/import/b5/b5d6115f-0370-4d7c-aad3-c194cc71cf98.json: HTML fallback response
+[2026-12-05T13:58:32.007Z] FAILED assets/internal/import/bc/bcd64cc6-2dd9-43f6-abbe-66318d332032.json: HTML fallback response
+[2026-12-05T13:58:32.201Z] FAILED assets/internal/import/c2/c27215d8-6835-4b68-bfbb-bdeac6100c04.json: HTML fallback response
+[2026-12-05T13:58:32.382Z] FAILED assets/internal/import/d9/d930590d-bb92-4cc8-8bd1-23cd027f9edf.json: HTML fallback response
+[2026-12-05T13:58:32.594Z] FAILED assets/internal/import/dd/dd3a144d-ab7f-41f0-82b8-2e43a090d496.json: HTML fallback response
+[2026-12-05T13:58:32.813Z] FAILED assets/internal/import/e9/e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f.json: HTML fallback response
+[2026-12-05T13:58:32.965Z] FAILED assets/internal/import/ef/efe8e2a3-eace-427b-b4f1-cb8a937ec77d.json: HTML fallback response
+[2026-12-05T13:58:33.292Z] FAILED assets/internal/import/f0/f0416e68-0200-4b77-a926-4f9d16e494da.json: HTML fallback response
+[2026-12-05T13:58:34.065Z] FAILED assets/internal/import/f9/f92806d7-1768-443f-afe8-12bcde84d0f0.json: HTML fallback response
+[2026-12-05T13:58:34.438Z] FAILED assets/internal/import/fd/fda095cb-831d-4601-ad94-846013963de8.json: HTML fallback response
+[2026-12-05T13:58:34.605Z] DOWNLOADED assets/resources/config.json 2427c3fff437583ebf7e0abee072c5d20a10d0271e4ae4fb5d87777f64633f39
+[2026-12-05T13:58:34.971Z] DOWNLOADED assets/resources/index.js 51a07ab61ee49561d29734ff6ee095b0d8a47998bbe30a6f1973bf3c8b7faa25
+[2026-12-05T13:58:35.573Z] DOWNLOADED assets/resources/import/58/58d6ce89-eaba-4ab6-9fee-76692b43719e.json cc6c22eba6b634cd1d6fca14524e8b2eb7f1b051bde8bb574bc1d0eb67843aa4
+[2026-12-05T13:58:36.256Z] DOWNLOADED assets/main/config.json 74e1f7c39ebeaa2b17c9e047da6076d7c2d3f08ce4d704d4d3c1640f72129b42
+[2026-12-05T13:58:36.972Z] DOWNLOADED assets/main/index.js c6a6cd3727ed88cb1e13db55de857733d16af00b5975d043e976df01fcc6e9ae
+[2026-12-05T13:58:37.927Z] DOWNLOADED assets/main/import/02/02533e237.json 794d569ffe5846bddaf8290ee26610a8242a45444d1e7fd8bd4443ff6d1d6c6c
+[2026-12-05T13:58:38.226Z] DOWNLOADED assets/main/import/02/028330366.json 574120b10a0317b3da51f430fd2ee0d692171f8e0e6feb650d2eeb051f089429
+[2026-12-05T13:58:38.376Z] DOWNLOADED assets/main/import/02/02b5cedb6.json 1686ecf08d4e747c73254a83bda44a0016ffd06cb457338f332233e38289f72a
+[2026-12-05T13:58:38.545Z] DOWNLOADED assets/main/import/03/032321279.json 64fdb87862b0b1eccfcdba6f4af35066682c6926f5ae263cc4dc89e8215a4c7b
+[2026-12-05T13:58:39.067Z] DOWNLOADED assets/main/import/05/0517f99fb.json c81b9ac5f97e40241592bf23c0252e2175e59cd7f8467fa6075f96ba99d33aed
+[2026-12-05T13:58:39.191Z] DOWNLOADED assets/main/import/0a/0a94fbc20.json 6fff1e9707edaed99823b55e538c660dc2a2475e5614d81fff137e8fbd894144
+[2026-12-05T13:58:39.401Z] DOWNLOADED assets/main/import/0e/0e1b28c86.json 6723e0a71bbd0cda1c452ce95bb5f23541eb8f203c95223946240ea19ba22c2c
+[2026-12-05T13:58:39.526Z] DOWNLOADED assets/main/import/01/019ffc4e-f509-4987-b52b-911b22b7045d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:39.998Z] FAILED assets/main/import/34/34dc5451-5b06-485e-a382-e2a7cfb5ab49.json: HTML fallback response
+[2026-12-05T13:58:40.133Z] FAILED assets/main/import/e5/e5f1527c-7d1f-4dd2-bda9-a60086dd7070.json: HTML fallback response
+[2026-12-05T13:58:40.288Z] FAILED assets/main/import/01/01ab50ec-cc78-48a1-ba4c-5d1ca5bb3cfe.json: HTML fallback response
+[2026-12-05T13:58:40.409Z] DOWNLOADED assets/main/import/04/04b09f4a-ab5b-443e-88b5-893274f6f98c.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:40.549Z] DOWNLOADED assets/main/import/06/069a595f-fcb8-489c-8dc1-4a23143b1e95.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:40.700Z] DOWNLOADED assets/main/import/07/0771600a-5e31-4734-b956-468294259133.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:41.205Z] DOWNLOADED assets/main/import/07/07be397c-9791-469a-bbc1-d877284eb9d3.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:41.330Z] DOWNLOADED assets/main/import/09/0948afc1-72aa-4586-ab7e-bdd5471904aa.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:41.505Z] DOWNLOADED assets/main/import/0c/0ca2f3da-26b7-4bcc-86b3-8256d634c537.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:41.843Z] FAILED assets/main/import/0d/0d2771ba-c371-47fa-9e64-60b36cb44180.json: HTML fallback response
+[2026-12-05T13:58:42.104Z] DOWNLOADED assets/main/import/0d/0d44c389-7f86-4e38-83f4-d075b5c517a9.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:42.243Z] DOWNLOADED assets/main/import/0e/0e3d767f-1f69-434f-894a-ba6b91354d8e.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:43.355Z] DOWNLOADED assets/main/import/0f/0f04ec5a-abbc-42ce-9dfc-9363e0f33faa.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:43.621Z] DOWNLOADED assets/main/import/0f/0f36b255-18ff-4871-b2c1-335b2e975463.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:44.169Z] DOWNLOADED assets/main/import/10/1062bbb3-5949-461b-86e8-2d239b7ade80.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:44.517Z] FAILED assets/main/import/12/12621bf9-dcd8-481b-95a9-077249e88ace.json: HTML fallback response
+[2026-12-05T13:58:44.661Z] DOWNLOADED assets/main/import/13/13a32438-dc26-492a-8b50-a421a32fa93c.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:45.205Z] FAILED assets/main/import/14/14ddb3d9-0657-450e-b9ea-deae70361363.json: HTML fallback response
+[2026-12-05T13:58:45.571Z] FAILED assets/main/import/15/151222eb-8258-4797-89b8-13bcdfe528c6.json: HTML fallback response
+[2026-12-05T13:58:45.715Z] DOWNLOADED assets/main/import/15/15466928-91d5-401c-b03e-ff39e7f9b159.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:45.868Z] DOWNLOADED assets/main/import/15/1560ae66-f79c-4d78-ab28-f7590080b37d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:46.427Z] FAILED assets/main/import/15/15a7848c-32c0-4f9f-9a78-8acce5d1d94a.json: HTML fallback response
+[2026-12-05T13:58:46.840Z] DOWNLOADED assets/main/import/17/1732f784-3264-46e1-a503-9ca9f6c62436.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:47.203Z] DOWNLOADED assets/main/import/17/17797549-4021-4491-853a-abf0fb15f875.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:47.355Z] DOWNLOADED assets/main/import/17/17a56995-1ef6-46a9-8c54-f6584aa85917.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:47.866Z] DOWNLOADED assets/main/import/18/18560da9-6e61-4ac9-ad0c-53b565f2afaa.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:48.018Z] DOWNLOADED assets/main/import/18/187dc8c7-2c6c-484f-b159-ea25915b9e50.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:48.233Z] DOWNLOADED assets/main/import/19/191c9b2a-38dc-4d1d-842d-a84bfa72f0af.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:48.474Z] FAILED assets/main/import/1c/1c1df524-f7e3-4e48-8c7f-002006b964df.json: HTML fallback response
+[2026-12-05T13:58:48.588Z] DOWNLOADED assets/main/import/1c/1c832495-88cb-41d4-80b9-081a10f477b8.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:49.075Z] FAILED assets/main/import/1e/1e439250-8fe5-41a6-8694-6e42865f057d.json: HTML fallback response
+[2026-12-05T13:58:49.220Z] DOWNLOADED assets/main/import/1f/1fdaa3e8-6090-4102-904e-c6b38efda357.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:49.360Z] DOWNLOADED assets/main/import/22/222df856-a870-4def-a95a-a69c8c9cd283.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:50.478Z] DOWNLOADED assets/main/import/22/22bb0c1d-63d9-4f3e-ba2f-9c1ae25594ed.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:50.641Z] DOWNLOADED assets/main/import/22/22ec90a4-af99-403c-8c1b-b21a4df7f49f.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:50.771Z] DOWNLOADED assets/main/import/23/2371cb2e-bc27-4dbb-9515-745897c69929.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:50.912Z] DOWNLOADED assets/main/import/24/24811124-967c-42c5-b0f6-2ad1ff6ca594.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:51.031Z] DOWNLOADED assets/main/import/24/24a704da-2867-446d-8d1a-5e920c75e09d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:51.151Z] DOWNLOADED assets/main/import/27/27805e3a-2d46-4577-bacf-845e5fe1f98a.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:51.308Z] FAILED assets/main/import/28/283b7873-76b2-4ebc-9838-2641ba16e152.json: HTML fallback response
+[2026-12-05T13:58:51.439Z] DOWNLOADED assets/main/import/28/28837571-7e19-4d81-9839-77f1841be3e1.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:51.655Z] DOWNLOADED assets/main/import/28/28d1634d-43b1-4de8-b1a4-40cf290b42b7.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:52.164Z] DOWNLOADED assets/main/import/29/2959a3e2-852a-4489-b9d3-8dc05cc4e515.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:52.270Z] DOWNLOADED assets/main/import/29/29bde323-10c0-457a-9011-12553749bf8f.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:52.754Z] DOWNLOADED assets/main/import/2e/2eef18c8-c178-4429-b505-62cfcb1bb714.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:53.024Z] DOWNLOADED assets/main/import/2f/2f1fd935-67ad-46fa-aa3e-e1eedf3ef70c.json 6dfa3c0de2e1503d5c8ffe00e9594729e0eda1d6cff38f5b24be6cca3d8b1602
+[2026-12-05T13:58:53.275Z] DOWNLOADED assets/main/import/2f/2fe411c3-28be-44fa-bacb-584e10ec3c31.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:53.536Z] DOWNLOADED assets/main/import/31/31d9e657-7c0f-4e19-86df-7228d46ea0f6.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:53.716Z] DOWNLOADED assets/main/import/32/32b22167-2052-40cc-8152-16b8393ab5a8.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:54.213Z] DOWNLOADED assets/main/import/33/332f2cdd-fcd4-4c74-83ca-4a07f284a63e.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:54.484Z] DOWNLOADED assets/main/import/33/33f6ec28-d20b-4459-bf6a-e90cadf9f284.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:55.637Z] FAILED assets/main/import/3c/3c699bfe-6249-458e-b023-2de903539d6f.json: HTML fallback response
+[2026-12-05T13:58:55.778Z] DOWNLOADED assets/main/import/3c/3c74f1f0-664f-45e0-a1c9-0be558fb7da3.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:55.931Z] DOWNLOADED assets/main/import/3e/3e116aea-0fd4-4cc4-809d-0701a5d958e2.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:56.494Z] DOWNLOADED assets/main/import/3e/3eeb31f4-6826-4940-b8dd-3ba74b57e60d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:57.892Z] DOWNLOADED assets/main/import/3f/3ff60bc5-961d-4134-8f37-f0ff6f06842d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:58.069Z] DOWNLOADED assets/main/import/40/403450ac-99e4-4893-af79-1d8108715cd0.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:58.610Z] DOWNLOADED assets/main/import/41/411771c0-500f-44fe-ad4c-81cb2855fbbe.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:59.224Z] DOWNLOADED assets/main/import/42/42c586e8-617b-4f6d-b050-921c54c2704f.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:59.395Z] FAILED assets/main/import/43/43718b5b-bd7f-483a-a4ec-a5627e926dfc.json: HTML fallback response
+[2026-12-05T13:58:59.509Z] DOWNLOADED assets/main/import/44/44095d82-f827-487e-be57-abe4ebcfe37b.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:58:59.635Z] DOWNLOADED assets/main/import/48/484415c9-1f57-4fb3-a4d6-f1269f92f2a9.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:00.149Z] DOWNLOADED assets/main/import/49/490e273b-f46b-4dfd-8284-cfb8e78291a5.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:00.410Z] DOWNLOADED assets/main/import/49/49f91207-5a39-457c-b048-f5950fe36f95.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:00.564Z] DOWNLOADED assets/main/import/4c/4c10ab9e-725e-42da-b24a-d828dcd8e3b5.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:00.757Z] FAILED assets/main/import/4e/4e1d5039-6a6d-43ed-9fdb-11c41b25a9a2.json: HTML fallback response
+[2026-12-05T13:59:00.885Z] DOWNLOADED assets/main/import/4e/4ed29936-f73c-4f44-8cff-f8fe1c63b928.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:01.095Z] DOWNLOADED assets/main/import/50/50fb7cc7-07ea-4599-96a0-6b854286e05e.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:01.285Z] DOWNLOADED assets/main/import/51/511552f6-367f-429d-9364-cb1a46439458.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:01.423Z] DOWNLOADED assets/main/import/54/54321414-8093-4174-9b75-e5b605970cde.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:01.537Z] DOWNLOADED assets/main/import/55/554e633d-c5b3-432f-8187-931668ebe564.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:02.090Z] FAILED assets/main/import/56/5680393f-961d-4734-8f98-a5dde6137057.json: HTML fallback response
+[2026-12-05T13:59:02.216Z] DOWNLOADED assets/main/import/56/568376dd-b69e-4fe9-81ea-e95efa46a576.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:02.367Z] DOWNLOADED assets/main/import/57/574a65a1-38cd-4987-9138-5c064a55c0fa.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:02.761Z] DOWNLOADED assets/main/import/57/57ae81e3-5c7e-46ba-96aa-abf1f20cc19b.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:02.965Z] FAILED assets/main/import/58/58a84132-3f39-49dd-967d-11ace79cc66a.json: HTML fallback response
+[2026-12-05T13:59:03.130Z] DOWNLOADED assets/main/import/59/599bc5e6-d564-4f8a-9296-3def9ab58063.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:03.305Z] DOWNLOADED assets/main/import/5b/5b559002-b66a-4ada-a52d-d786c89de317.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:03.848Z] FAILED assets/main/import/5b/5bf00a3a-bb3e-4de9-82b6-52d37f03540f.json: HTML fallback response
+[2026-12-05T13:59:04.243Z] DOWNLOADED assets/main/import/5c/5cb9da17-6a15-44b4-a66d-02e8dff57d00.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:04.442Z] DOWNLOADED assets/main/import/5f/5f3ee891-df93-46e7-ad98-8bc10801e5e2.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:04.606Z] DOWNLOADED assets/main/import/61/61b843d6-41f0-4a65-894a-ee78aac6892e.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:05.186Z] DOWNLOADED assets/main/import/63/6324dc4f-3dbc-42f0-b422-96fe83633aff.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:05.340Z] DOWNLOADED assets/main/import/63/63bf665f-70c4-4fd5-9ea9-8a76107cbe9c.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:05.880Z] DOWNLOADED assets/main/import/65/6524b578-1f9c-428d-b302-2f6f92daae6b.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:06.004Z] DOWNLOADED assets/main/import/67/67204589-879d-4d30-9bd4-98c7c06525e8.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:06.161Z] DOWNLOADED assets/main/import/67/67411d48-3a12-4aca-bf25-9c562ae1ced0.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:06.703Z] DOWNLOADED assets/main/import/67/676b5a03-faae-42b8-b891-4d7ee648007f.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:06.994Z] DOWNLOADED assets/main/import/68/68114b9c-a38e-4ffe-ac0a-86c32ac3d9a7.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:07.147Z] DOWNLOADED assets/main/import/68/6818f17c-3818-471f-a04b-39f35071763d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:07.295Z] DOWNLOADED assets/main/import/68/68f51804-cf31-4695-a7ab-b58a9c9df25c.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:07.436Z] DOWNLOADED assets/main/import/6a/6a46eb54-226a-4509-9c56-3861625e2976.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:07.573Z] DOWNLOADED assets/main/import/6f/6fb931b9-e33d-44cc-8ced-bfc95bad68ec.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:07.737Z] FAILED assets/main/import/6f/6fd5ee9f-dac7-4f98-a92e-13d971816720.json: HTML fallback response
+[2026-12-05T13:59:07.878Z] DOWNLOADED assets/main/import/71/71042305-7c90-46f0-a46a-77d34dfed8ab.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:08.013Z] DOWNLOADED assets/main/import/72/72483811-bdbb-4581-bdd7-3af6778b2376.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:08.185Z] FAILED assets/main/import/73/73a4631e-f339-4d39-b86d-609901d85c46.json: HTML fallback response
+[2026-12-05T13:59:08.350Z] DOWNLOADED assets/main/import/73/73fe7376-9197-4009-96d3-a269c3992961.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:08.493Z] DOWNLOADED assets/main/import/78/7847e50c-adf0-481a-87d0-96d5c5d920a7.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:09.096Z] DOWNLOADED assets/main/import/7b/7b5d930c-7089-4b08-b132-004bf9d782a9.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:09.364Z] FAILED assets/main/import/7c/7c1716f1-0bee-45e0-9d51-f0da8779c8b5.json: HTML fallback response
+[2026-12-05T13:59:09.688Z] DOWNLOADED assets/main/import/7d/7d2255f3-f032-43ea-b877-a4efe9229a5d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:10.239Z] DOWNLOADED assets/main/import/7d/7df3df04-ee3e-471f-984e-67c720105af1.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:10.684Z] FAILED assets/main/import/7e/7ee7aa6a-58fc-4199-985a-89826bfc8e7c.json: HTML fallback response
+[2026-12-05T13:59:10.843Z] DOWNLOADED assets/main/import/7f/7f3a33ed-7929-4b6f-9e28-6b6573ac5f6c.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:11.089Z] FAILED assets/main/import/80/8060daa5-6aa9-41bd-92a5-95a518af09c7.json: HTML fallback response
+[2026-12-05T13:59:11.224Z] DOWNLOADED assets/main/import/83/836894df-ec76-4ed3-b175-fd392fda7f58.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:11.371Z] DOWNLOADED assets/main/import/85/854e769f-e428-4466-b8f8-0a46b8c5d9ee.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:11.528Z] FAILED assets/main/import/85/856e30a6-b7aa-488c-933c-7800be77ea3f.json: HTML fallback response
+[2026-12-05T13:59:11.688Z] DOWNLOADED assets/main/import/85/85b0fbb3-49f0-48ef-ba50-701b580d59e4.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:11.827Z] DOWNLOADED assets/main/import/87/871e1fc0-6735-4982-b9af-95cfe27ab833.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:11.942Z] DOWNLOADED assets/main/import/88/888941be-13e5-405b-b917-3b4915b76735.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:12.538Z] DOWNLOADED assets/main/import/89/8947f154-7faf-404f-9428-c71558876366.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:12.657Z] DOWNLOADED assets/main/import/8a/8a2e65a2-1613-4a43-8a14-479cbe4ce9f9.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:12.800Z] DOWNLOADED assets/main/import/8c/8c6dbd01-f42b-4c32-a52b-f637f8446cad.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:13.260Z] DOWNLOADED assets/main/import/8d/8d3cc418-da8c-486b-9ea6-8e6e8b88aed8.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:13.467Z] FAILED assets/main/import/8d/8dd62049-3311-434a-b750-2af5abad1b0e.json: HTML fallback response
+[2026-12-05T13:59:13.600Z] DOWNLOADED assets/main/import/8e/8e4daf4b-69d0-4103-a572-f06a4af978fd.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:14.101Z] DOWNLOADED assets/main/import/91/9112144b-eb4f-4223-a3be-95dcbbb04f39.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:14.220Z] DOWNLOADED assets/main/import/91/913c0d18-673f-4fc6-a53f-059f8025fb72.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:15.023Z] DOWNLOADED assets/main/import/94/949693b3-c262-4c27-930b-821c49b66e81.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:15.158Z] DOWNLOADED assets/main/import/94/94ed459d-2009-408e-a869-9f3b88246736.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:15.261Z] DOWNLOADED assets/main/import/95/9578de1f-e091-457b-b4ca-d683a83fcb88.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:15.508Z] DOWNLOADED assets/main/import/96/96f8325f-834c-4bb6-9c4c-03c1e5ae6cbe.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:15.641Z] DOWNLOADED assets/main/import/98/989d2e97-f10a-4515-9772-2bf3f733b0e5.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:15.781Z] DOWNLOADED assets/main/import/99/9920544a-e4c2-4863-bb1e-15544b0a63f0.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:15.918Z] DOWNLOADED assets/main/import/9a/9ac747b7-d573-46cf-9cf0-9f46fe3e6b6b.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:16.036Z] DOWNLOADED assets/main/import/9b/9bba0fa6-9c29-4905-897c-d822b19e0f4c.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:16.559Z] DOWNLOADED assets/main/import/9b/9bcc4ec6-6b09-48a9-b9a1-0a7f304f2560.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:16.710Z] DOWNLOADED assets/main/import/9c/9c12c275-518f-45ee-8636-c694ac473ecf.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:16.843Z] DOWNLOADED assets/main/import/9f/9fd900dd-221b-4f89-8f2c-fba34243c835.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:17.006Z] FAILED assets/main/import/9f/9feca328-7bea-40fa-a8ab-9857fb48d1bd.json: HTML fallback response
+[2026-12-05T13:59:17.150Z] DOWNLOADED assets/main/import/a1/a110eb02-e556-41e0-bd29-92356f0a36d2.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:17.295Z] DOWNLOADED assets/main/import/a5/a5537870-a9b1-43a1-bf34-d5c12d6a1075.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:17.799Z] DOWNLOADED assets/main/import/a6/a6396450-3139-4499-b479-7c6e437235bd.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:17.915Z] DOWNLOADED assets/main/import/a6/a64cb046-4919-4477-b26a-c6f4626a57da.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:18.039Z] DOWNLOADED assets/main/import/a6/a6783a8c-d963-4370-b3ec-9127c365e2a9.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:18.168Z] DOWNLOADED assets/main/import/aa/aa0d5f72-becc-40df-9c82-188d6e11171b.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:18.387Z] DOWNLOADED assets/main/import/ad/adaa1842-70f4-4163-a51f-d208f85444d3.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:18.516Z] DOWNLOADED assets/main/import/ad/adb16146-6151-42ea-9128-4481a31b5a73.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:19.302Z] DOWNLOADED assets/main/import/ae/aecea475-ea54-49c2-91bc-9230e951cff0.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:19.433Z] DOWNLOADED assets/main/import/b0/b05a622c-432f-4e67-8fe5-73558ebffcfc.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:19.572Z] DOWNLOADED assets/main/import/b1/b167b720-6f6a-480f-a21b-1689a754b3fd.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:20.120Z] DOWNLOADED assets/main/import/b1/b1ec771b-197f-4796-8025-9d9f8f906987.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:20.277Z] DOWNLOADED assets/main/import/b2/b23876c2-e336-42c0-b174-03d6701fa31c.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:20.417Z] DOWNLOADED assets/main/import/b2/b2645dca-b587-4535-a9cb-5be8377e7eec.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:20.520Z] DOWNLOADED assets/main/import/b2/b2a19235-0762-4b4f-8d45-811bab0e8314.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:25.455Z] FAILED assets/main/import/b4/b4951a3f-95d3-4988-b13b-c5d5eeb2cb1e.json: HTML fallback response
+[2026-12-05T13:59:25.616Z] DOWNLOADED assets/main/import/b6/b6556e9c-4657-4d6c-8b7d-6e03528e164b.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:25.753Z] DOWNLOADED assets/main/import/b6/b66d0a74-0e14-48bf-b052-af9f0b46c78f.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:26.259Z] DOWNLOADED assets/main/import/b6/b6d9ba7e-4815-4ed9-87e1-8b22490755b0.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:26.516Z] DOWNLOADED assets/main/import/b7/b788e669-d117-421d-9193-1052a2f70af9.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:26.682Z] DOWNLOADED assets/main/import/b7/b7f9a2f3-b81b-4477-8f55-d93847420dac.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:26.837Z] DOWNLOADED assets/main/import/b8/b873f2f6-38f7-49a2-b2ab-040472d0c4e7.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:27.385Z] DOWNLOADED assets/main/import/b9/b95ea29a-a977-44e8-8060-e5dc3088e829.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:28.596Z] DOWNLOADED assets/main/import/ba/ba21476f-2866-4f81-9c4d-6e359316e448.json 0a34e9263b215bb661d6334db6a255497c6cdac1f1c40b130f50bf9d91f4dd39
+[2026-12-05T13:59:28.810Z] DOWNLOADED assets/main/import/bb/bb501b2b-7dc7-4339-a4f3-a2d1dc0f7bfb.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:29.359Z] DOWNLOADED assets/main/import/bb/bbb04e35-eeb4-44b8-830d-94ee2501fac6.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:29.529Z] FAILED assets/main/import/be/be346440-bacd-4b73-ac69-0d4b023ef267.json: HTML fallback response
+[2026-12-05T13:59:30.049Z] DOWNLOADED assets/main/import/be/be5e6b51-8d02-482c-9ec4-6e56926ba9bb.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:30.453Z] DOWNLOADED assets/main/import/be/bec5d0b3-6c00-4ed1-b443-8cf921c47acb.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:30.717Z] FAILED assets/main/import/be/bed7ec88-19b6-4a3c-96af-ca8cce48a005.json: HTML fallback response
+[2026-12-05T13:59:31.073Z] FAILED assets/main/import/bf/bf9c6a25-ca6e-4fc0-9eb1-69358c2164ea.json: HTML fallback response
+[2026-12-05T13:59:31.772Z] FAILED assets/main/import/bf/bf9dbc00-b5bb-43f3-90c0-feb0ae53d78a.json: HTML fallback response
+[2026-12-05T13:59:31.924Z] DOWNLOADED assets/main/import/c0/c05ff56b-112f-422a-9882-55eeeead080e.json 6dfa3c0de2e1503d5c8ffe00e9594729e0eda1d6cff38f5b24be6cca3d8b1602
+[2026-12-05T13:59:32.063Z] DOWNLOADED assets/main/import/c0/c0cdaa31-b87c-46e8-a612-799c25136851.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:32.253Z] FAILED assets/main/import/c2/c297615d-4228-4de7-99fa-d4fe36c0f548.json: HTML fallback response
+[2026-12-05T13:59:32.730Z] FAILED assets/main/import/c3/c36870ea-a345-4723-9a74-5ba58b18d2e7.json: HTML fallback response
+[2026-12-05T13:59:33.261Z] DOWNLOADED assets/main/import/c3/c3ad94ed-25f0-4b43-878d-dd85381893f1.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:33.400Z] DOWNLOADED assets/main/import/c3/c3b84b71-d941-4b99-8051-5eb53ec1cd7e.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:33.537Z] DOWNLOADED assets/main/import/c5/c5b8c672-8120-461b-9507-f4d8fb1a55b0.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:33.676Z] DOWNLOADED assets/main/import/c6/c6a2f591-a28a-4c31-9505-b2d2bd77638d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:34.555Z] DOWNLOADED assets/main/import/c9/c9f8475f-772e-4826-ba79-6776c8e6025d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:34.736Z] FAILED assets/main/import/ca/ca77eb0c-1905-4cd4-a8d2-7dde4f23a247.json: HTML fallback response
+[2026-12-05T13:59:34.870Z] DOWNLOADED assets/main/import/cb/cba4211f-be1e-4aba-8974-de87fb169bcf.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:35.008Z] DOWNLOADED assets/main/import/cc/ccb04b8e-2805-445b-8e6c-4d7ff3632fb4.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:35.175Z] DOWNLOADED assets/main/import/cf/cf0d44e1-c05d-44a5-969e-b6815cc4ee93.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:35.674Z] FAILED assets/main/import/d1/d13d39a6-4cff-44ec-bb6f-f219a2d11150.json: HTML fallback response
+[2026-12-05T13:59:35.823Z] DOWNLOADED assets/main/import/d2/d26d9dec-aae0-424b-a14f-8702022350ee.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:35.955Z] DOWNLOADED assets/main/import/d5/d5cfd35c-3fd0-48c0-8776-d303ba6c4698.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:36.498Z] DOWNLOADED assets/main/import/d6/d67a89cf-c955-4399-b7b4-c11c8eb5e334.json 6dfa3c0de2e1503d5c8ffe00e9594729e0eda1d6cff38f5b24be6cca3d8b1602
+[2026-12-05T13:59:36.663Z] FAILED assets/main/import/d6/d6c15333-a3ee-4e19-b378-c6fc04405ae7.json: HTML fallback response
+[2026-12-05T13:59:36.812Z] DOWNLOADED assets/main/import/d9/d969aa4d-4a52-4743-bb03-7afb19caaa4f.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:37.019Z] DOWNLOADED assets/main/import/d9/d9897a16-8eee-40ba-b49d-5f11c800291a.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:37.784Z] DOWNLOADED assets/main/import/da/da14e90e-085e-44f7-8fb8-ebb7aa144857.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:37.943Z] FAILED assets/main/import/da/da6feeb5-6e2c-45d3-bab6-7b5c548bbbed.json: HTML fallback response
+[2026-12-05T13:59:38.107Z] DOWNLOADED assets/main/import/da/dac7ee02-8f08-4b3b-9f51-08eb4513fe7e.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:38.590Z] DOWNLOADED assets/main/import/db/db52726f-6870-4a14-a34e-5a0cf0c2aab3.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:38.729Z] DOWNLOADED assets/main/import/db/dbc0c071-18f9-4518-99a4-cbd26eb786c8.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:38.955Z] FAILED assets/main/import/db/dbd99c8e-16f4-471a-a291-5cda98241528.json: HTML fallback response
+[2026-12-05T13:59:39.161Z] FAILED assets/main/import/dc/dc88fad9-ed7f-4a3b-a813-3f160d404962.json: HTML fallback response
+[2026-12-05T13:59:39.304Z] DOWNLOADED assets/main/import/dc/dc928a12-03ff-4142-93c1-91172a7079f2.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:39.420Z] DOWNLOADED assets/main/import/de/de2ef62d-ffbd-405c-8a29-9d82ae629b0e.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:39.576Z] FAILED assets/main/import/df/df326490-0d9c-4753-99d8-7993610f763a.json: HTML fallback response
+[2026-12-05T13:59:39.717Z] DOWNLOADED assets/main/import/e1/e11c6f9e-f58f-4a55-9bd3-ba64eaacf602.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:39.856Z] DOWNLOADED assets/main/import/e2/e248bd8d-84eb-4a88-8aa2-70f405b9b627.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:40.071Z] DOWNLOADED assets/main/import/e4/e4350f53-0ef1-4468-86b0-bad8ebb1902f.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:40.205Z] DOWNLOADED assets/main/import/e4/e45f27d4-b6a1-4c7b-85fa-a7b529870f15.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:40.344Z] DOWNLOADED assets/main/import/e4/e4ac1b2b-b806-4bf2-a071-5bb675cd0c5d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:40.499Z] DOWNLOADED assets/main/import/e5/e5c06e21-f1be-4009-97e7-031d8d6c0450.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:40.615Z] DOWNLOADED assets/main/import/e5/e5ddd927-1321-4e1b-86ee-3a8f74cfc326.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:40.754Z] DOWNLOADED assets/main/import/e6/e6312c9f-dfbb-48be-a314-9ec00fe3d072.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:40.996Z] DOWNLOADED assets/main/import/ea/ea0670cd-2c0b-4089-a369-4ba32dd46615.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:41.206Z] DOWNLOADED assets/main/import/ea/eabd40d8-aded-454f-ad9d-653b5edfb89a.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:41.338Z] DOWNLOADED assets/main/import/ea/eafedfe7-378d-478e-b315-f6df1b9fab3b.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:41.965Z] FAILED assets/main/import/eb/ebcbb601-95df-476e-9a2e-483d08f577bd.json: HTML fallback response
+[2026-12-05T13:59:42.087Z] DOWNLOADED assets/main/import/ec/ec9322e3-bc8e-4010-804d-e7b052e51cac.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:42.636Z] DOWNLOADED assets/main/import/ec/ecbd0321-38a9-4c58-ace8-b114e5408eb2.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:42.755Z] DOWNLOADED assets/main/import/ee/ee84d891-8121-4cd1-ae3c-296d67535e1e.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:42.881Z] DOWNLOADED assets/main/import/ef/ef8e0813-8390-4ab2-9551-477f9cc3c950.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:43.114Z] DOWNLOADED assets/main/import/f2/f25f4d83-eaf9-4c63-b789-3fa66c2d5ea2.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:43.312Z] FAILED assets/main/import/f5/f567bcb2-42bd-4743-85bd-a7ab000311e3.json: HTML fallback response
+[2026-12-05T13:59:43.414Z] DOWNLOADED assets/main/import/f6/f68488e9-037e-4825-a0d9-2d666cf1849d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:43.533Z] DOWNLOADED assets/main/import/f6/f6ea0d92-f3f7-4288-be90-48df7c90fdbf.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:43.661Z] DOWNLOADED assets/main/import/f8/f898e0b9-143f-4bd5-b489-eacf7976f180.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:44.174Z] DOWNLOADED assets/main/import/fa/fa78e21f-d31a-4c95-846b-dda4b082b37d.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:44.395Z] DOWNLOADED assets/main/import/fa/faeaa943-973e-43c2-89cd-a4604bda2914.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:44.499Z] DOWNLOADED assets/main/import/fb/fb3ad8a5-0987-47e3-af4e-f69fee8ad837.json 60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d
+[2026-12-05T13:59:45.096Z] DOWNLOADED assets/main/import/fd/fd8ec536-a354-4a17-9c74-4f3883c378c8.json c2eee4552a460ed97591f527e127b95c811d5f796b9448f3f705974af9beba9d
+[2026-12-05T13:59:45.096Z] ========== RECOVERY SUMMARY ==========
+[2026-12-05T13:59:45.097Z] Downloaded: 199
+[2026-12-05T13:59:45.097Z] Existing: 0
+[2026-12-05T13:59:45.097Z] Failed: 59

@@ -1,0 +1,3 @@
+{
+  "hasSplashScreen": true
+}
